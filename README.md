@@ -1,5 +1,7 @@
 # wireguard-mesh
 
+[English](README.md) · [Українська](README.uk.md)
+
 > Automated **WireGuard full-mesh network topology** & configuration generator for multi-cloud node interconnects written in **Go**.
 
 [![Go](https://img.shields.io/badge/Go-1.22-00ADD8?style=flat-square&logo=go)](https://golang.org)
